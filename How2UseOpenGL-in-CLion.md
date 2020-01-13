@@ -2,3 +2,16 @@
 Open CLion and create **C++ Executable** project
 
 From [File/New Project] ➡️  [C++ Executable]
+
+For CLion Help [here](https://pleiades.io/help/clion/installation-guide.html)
+
+# Step2
+Edit the CMakeList.txt
+
+```
+find_package(GLUT)
+find_package(OpenGL)
+add_executable([binary-name] [file-name])
+target_link_libraries([binary-name] ${GLUT_LIBRARY})
+target_link_libraries([binary-name] ${OPENGL_LIBRARY})
+```
