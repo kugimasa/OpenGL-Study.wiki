@@ -21,4 +21,4 @@ target_link_libraries([binary-name] ${OPENGL_LIBRARY})
 ```
 
 ---
-If you've started with a cloned repository, first set up CMake.
+If you've started with a cloned repository, first set up **CMake**.
