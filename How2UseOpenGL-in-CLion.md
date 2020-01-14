@@ -5,7 +5,11 @@ From [File/New Project] ➡️  [C++ Executable]
 
 For CLion Help [here](https://pleiades.io/help/clion/installation-guide.html)
 
+---
+Or **clone** a remote repository and open it from CLion.
+ 
 # Step2
+
 Edit the CMakeList.txt
 
 ```
@@ -15,3 +19,6 @@ add_executable([binary-name] [file-name])
 target_link_libraries([binary-name] ${GLUT_LIBRARY})
 target_link_libraries([binary-name] ${OPENGL_LIBRARY})
 ```
+
+---
+If you've started with a cloned repository, first set up CMake.
