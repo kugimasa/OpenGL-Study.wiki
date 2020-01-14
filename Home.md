@@ -1,5 +1,5 @@
 # Welcome to the OpenGL-Study wiki!
 
 ## Contents
-* How2
+* [How2UseOpenGL in CLion](../How2UseOpenGLinCLion)
 * 
