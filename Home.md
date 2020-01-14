@@ -2,4 +2,4 @@
 
 ## Contents
 * [How2UseOpenGL in CLion](./How2UseOpenGL-in-CLion)
-* [](../)
+* [Words](./Words)
