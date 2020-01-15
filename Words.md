@@ -9,5 +9,15 @@ OpenGL Shading Language
 ### GLUT
 [OpenGL Utility Tool Kit](http://freeglut.sourceforge.net/)
 
-### [GLFW](https://www.glfw.org/)
+### GLFW
 An API Library for creating windows.
+
+See [here](https://www.glfw.org/) for more details.
+
+---
+### SDL
+Simple DirectMedia Layer
+
+Also a windowing library like GLFW
+
+### GLEW
