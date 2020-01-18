@@ -19,6 +19,12 @@ add_executable([binary-name] [file-name])
 target_link_libraries([binary-name] ${GLUT_LIBRARY})
 target_link_libraries([binary-name] ${OPENGL_LIBRARY})
 ```
+or 
+
+```
+add_executable([binary-name] [file-name])
+target_link_libraries([binary-name] -lOpenGL32 -lfreeGLUT)
+```
 
 ---
 If you've started with a cloned repository, first set up **CMake**.
