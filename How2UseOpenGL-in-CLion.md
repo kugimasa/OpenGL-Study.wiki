@@ -28,3 +28,14 @@ target_link_libraries([binary-name] -lOpenGL32 -lfreeGLUT)
 
 ---
 If you've started with a cloned repository, first set up **CMake**.
+
+# Step3
+
+Edit code
+
+Import GL/glut.h
+
+`#include<GL/glut.h> `
+
+If you get
+`GL/glut.h file not found`
