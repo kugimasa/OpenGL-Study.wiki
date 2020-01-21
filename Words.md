@@ -9,6 +9,8 @@ OpenGL Shading Language
 ### GLUT
 [OpenGL Utility Tool Kit](http://freeglut.sourceforge.net/)
 
+⚠️  Using GLUT on MacOSX gives a deprecated warning
+
 ### GLFW
 An API Library for creating windows.
 
