@@ -38,5 +38,5 @@ Import GL/glut.h
 `#include<GL/glut.h> `
 
 If you get
-`GL/glut.h file not found`
-There might be something wrong with the `CMakeList.txt`
+`GL/glut.h file not found`,
+there might be something wrong with the `CMakeList.txt`
